@@ -1,7 +1,7 @@
 1. Download latest version from [here](https://github.com/tulihub/moonbot/releases) 
 2. Unzip the files
 3. Update application.properties file:
-     * bot.user_id - your Telegram chat id. Can be found at 
+     * bot.user_id - your Telegram chat id. Can be found at [@MyTelegramID_bot](https://telegram.me/MyTelegramID_bot)
      * bot.token - create your bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here
      * bot.license - place your license key or leave empty for trial period
      * bittrex.api.key + secret (optional)- put here your bittrex API key and secret (READ ONLY)
