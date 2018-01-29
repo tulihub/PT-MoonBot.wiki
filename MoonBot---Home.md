@@ -4,4 +4,4 @@ MoonBot is a private telegram bot that allows you to track and monitor your cryp
 
 
 
-To install your private MoonBot, follow the instructions here.
+To install your private MoonBot, follow the instructions [here](https://github.com/tulihub/moonbot/wiki/Installation).
