@@ -14,5 +14,6 @@
      * monitor.btc.watch_rate (premium) - set the change in usd price you want to get notification for
      * crumbs.\<coin\> - set the minimum amount to track for specific coin, aka "dust".
      * moonbot.show.lifetime.average - show lifetime average of a coin.
-4. run: just double click moonbot and wait for > I'm UP! message
+4. Enter your bot, press "Start"
+5. Run: just double click moonbot and wait for > I'm UP! message
 
