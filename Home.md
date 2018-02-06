@@ -34,5 +34,5 @@ Bal: Life time balance (all_sells - all_buys + current_balance).<br />
 Val: Current value of your holdings.<br />
 <br />
 ### More info: <br />
-Installation: https://github.com/tulihub/moonbot/wiki/Installation<br />
+Installation: https://github.com/tulihub/moonbot/wiki/Quick-Installation<br />
 Telegram: https://t.me/MoonBot_com <br />
