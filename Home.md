@@ -27,7 +27,6 @@ Use the following commands to share Profit Trailer sales, pairs and dca(s) statu
 /sales [n]: Share latest n (5) sells.<br />
 /pairs [n]: Share current n (all) pairs.<br />
 /dca [n]: Share n (all) DCAs.<br />
-/dca [n]: Share n (all) DCAs.<br />
 /allowgroup : ⛔️ Allow all group members to control your bot.<br />
 /bangroup : Ban group members from controlling your bot.<br />
 Don't forget to mention your bot name (@<your_bot>) <br />
