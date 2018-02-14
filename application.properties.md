@@ -8,6 +8,7 @@
 * pt.trade.settings.path - Profit Trailer trade **directory** path 
 * pt.trade.json.path - ProfitTrailerData.json **directory** path
 * pt.feeder.config.path - PT Feeder config **directory** path
+* pt.feeder.show.pairs - set to true to enforce displaying pairs when feeder enabled
 * btc.investment (optional)- set your BTC investment to track your total BTC profit
 * usd.investment (optional)- set your USD investment to track your total USD profit
 * monitor.btc.watch_rate (optional)- set the change in usd price you want to get notification for
