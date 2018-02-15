@@ -1,16 +1,76 @@
 
-* bot.user_id - your Telegram chat id. Can be found at [@MyTelegramID_bot](https://telegram.me/MyTelegramID_bot)
-* bot.token - create your bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here
-* bittrex.api.key + secret - put here your bittrex API key and secret (READ ONLY)
-* binance.api.key + secret - put here your binance API key and secret (READ ONLY)
-* profit.trailer.host - Profit Trailer host - to monitor PT is active 
-* profit.trailer.port - Profit Trailer port
-* pt.trade.settings.path - Profit Trailer trade **directory** path 
-* pt.trade.json.path - ProfitTrailerData.json **directory** path
-* pt.feeder.config.path - PT Feeder config **directory** path
-* pt.feeder.show.pairs - set to true to enforce displaying pairs when feeder enabled
-* btc.investment (optional)- set your BTC investment to track your total BTC profit
-* usd.investment (optional)- set your USD investment to track your total USD profit
-* monitor.btc.watch_rate (optional)- set the change in usd price you want to get notification for
-* crumbs.\<coin\> (optional)- set the minimum amount to track for specific coin, aka "dust".
+## Properties
+To leverage most of moonbot, we recommend reading this page.
+
+### General 
+**bot.user_id** (mandatory)
+Your Telegram chat id. Can be found at [@MyTelegramID_bot](https://telegram.me/MyTelegramID_bot)
+``` markdown
+bot.user_id=
+```
+**bot.token** (mandatory)
+Create your bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here.
+``` markdown
+bot.token=
+```
+**btc.investment** (optional)
+Set your BTC investment to track your total BTC profit
+``` markdown
+btc.investment=
+```
+**usd.investment** (optional)
+Set your USD investment to track your total USD profit
+``` markdown
+usd.investment=
+```
+<br>
+### Exchange(s) keys
+Moonbot uses READ ONLY keys to retrieve and display your holdings values, profits and status.<br>
+
+Set your **bittrex** API key and secret (READ ONLY) to view your holdings status
+``` markdown
+bittrex.api.key=
+bittrex.api.secret=
+```
+Set your **binance** API key and secret (READ ONLY) to view your holdings status
+``` markdown
+binance.api.key=
+binance.api.secret=
+```
+
+
+### Profit Trailer properties <br>
+** If you placed your moonbot folder inside Profit Trailer folder - you should be already set.  <br> 
+Moonbot uses several methods to read, update and display Profit Trailer properties.  <br>
+You can update those settings to enforce non-default values:<br>
+Profit Trailer host - to monitor PT is active (default to localhost)
+``` markdown
+profit.trailer.host=
+```
+Profit Trailer port (default to server.port)
+``` markdown
+profit.trailer.port=
+```
+Profit Trailer directory - Profit Trailer **directory** path 
+``` markdown
+profit.trailer.directory=
+```
+
+
+### PT Feeder properties:<br>
+To enable feeder settings, set the following property with the path to your feeder folder.<br>
+i.e "/var/app/feeder" or "C:/Desktop/PTFeeder" <br>
+``` markdown
+pt.feeder.directory.path=
+```
+Enforce displaying pairs when feeder enabled (first 150 only).<br>
+``` markdown
+pt.feeder.show.pairs=true
+```
+
+
+### Others 
+    * monitor.btc.watch_rate (optional)- set the change in usd price you want to get notification for
+    * crumbs.\<coin\> (optional)- set the minimum amount to track for specific coin, aka "dust".
+
 
