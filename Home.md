@@ -3,9 +3,10 @@
 MoonBot is a private telegram bot that helps you monitor and track your crypto tradings.
 Moonbot supports **Profit Trailer**, you can see (and share) your sales, pairs and dca status as well as updating your bot settings remotely (**PT Feeder** too)!
 <br /><br />
+[Get your version now!](https://github.com/tulihub/moonbot/wiki/Quick-Installation)
+<br>
 
 The bot is free for use!
-
 Advanced features are included in Premium (lifetime licence) membership.<br />
 Install your version and get 48h trial of Premium features!<br /><br />
 
