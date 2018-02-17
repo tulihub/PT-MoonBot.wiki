@@ -1,4 +1,5 @@
-5 quick steps:
+5 minutes setup:
+
 1. Download latest version from [here](https://github.com/tulihub/moonbot/releases), and unzip the files
 2. Move moonbot folder near your Profit Trailer folder<br> ![folder structure example](https://github.com/tulihub/moonbot/blob/master/folder%20structure%20example.png)
 3. Update following fields in application.properties file:
@@ -10,6 +11,6 @@
     * Windows: double click moonbot.exe and wait for > I'm UP! message
     * MacOs\Linux: run ./moonbot and wait for > I'm UP! message
 
-Additional configuration description can be found [here](https://github.com/tulihub/moonbot/wiki/application.properties).
+Advanced configuration description can be found [here](https://github.com/tulihub/moonbot/wiki/application.properties).
 
 Join our community for more support: https://t.me/MoonBot_com
