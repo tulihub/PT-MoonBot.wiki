@@ -23,7 +23,7 @@ Set your USD investment to track your total USD profit
 ``` markdown
 usd.investment=
 ```
-<br>
+
 ### Exchange(s) keys
 Moonbot uses READ ONLY keys to retrieve and display your holdings values, profits and status.<br>
 
