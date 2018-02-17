@@ -54,7 +54,10 @@ Profit Trailer directory - Profit Trailer **directory** path  (default to "../Pr
 ``` markdown
 profit.trailer.directory=
 ```
-
+Profit Trailer restart command - (BETA | Tested on linux & macos), set your PT restart command to enable the /restartpt command. 
+``` markdown
+profit.trailer.restart.command=
+```
 
 ### PT Feeder properties:<br>
 To enable feeder settings, set the following property with the path to your feeder folder.<br>
