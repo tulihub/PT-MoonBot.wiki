@@ -1,7 +1,7 @@
 Few quick steps:
 1. Download latest version from [here](https://github.com/tulihub/moonbot/releases) 
 2. Unzip the files
-3. Move moonbot folder into your Profit Trailer folder
+3. Move moonbot folder near your Profit Trailer folder<br> ![folder structure example](https://github.com/tulihub/moonbot/blob/master/folder%20structure%20example.png)
 4. Update following fields in application.properties file:
      * bot.user_id - your Telegram chat id. Can be found at [@MyTelegramID_bot](https://telegram.me/MyTelegramID_bot)
      * bot.token - create your bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here
