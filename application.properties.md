@@ -1,6 +1,6 @@
 
 ## Properties
-To leverage most of moonbot, we recommend reading this page.
+To leverage most of MoonBot, we recommend reading this page.
 
 ### General 
 **bot.user_id** (mandatory)
@@ -39,19 +39,18 @@ binance.api.secret=
 ```
 
 
-### Profit Trailer properties <br>
-** If you placed your moonbot folder inside Profit Trailer folder - you should be already set.  <br> 
-Moonbot uses several methods to read, update and display Profit Trailer properties.  <br>
+### Profit Trailer integraion <br>
+Moonbot uses several methods to read, update and display Profit Trailer data.  <br>
 You can update those settings to enforce non-default values:<br>
 Profit Trailer host - to monitor PT is active (default to localhost)
 ``` markdown
 profit.trailer.host=
 ```
-Profit Trailer port (default to server.port)
+Profit Trailer port (default to 8081)
 ``` markdown
 profit.trailer.port=
 ```
-Profit Trailer directory - Profit Trailer **directory** path 
+Profit Trailer directory - Profit Trailer **directory** path  (default to "../ProfitTrailer") 
 ``` markdown
 profit.trailer.directory=
 ```
@@ -72,5 +71,6 @@ pt.feeder.show.pairs=true
 ### Others 
     * monitor.btc.watch_rate (optional)- set the change in usd price you want to get notification for
     * crumbs.\<coin\> (optional)- set the minimum amount to track for specific coin, aka "dust".
-
+    * moonbot.keys.max.length (optional)- set maximum number of buttons keys
+    * moonbot.debug (optional)- set to true to log debug information
 
