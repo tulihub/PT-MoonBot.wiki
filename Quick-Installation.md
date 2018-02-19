@@ -9,7 +9,7 @@
 4. Enter your telegram bot, press "Start"
 5. Run: 
     * Windows: double click moonbot.exe and wait for > I'm UP! message
-    * MacOs\Linux: run ./moonbot and wait for > I'm UP! message
+    * MacOs\Linux: run ./moonbot from terminal and wait for > I'm UP! message
 
 Advanced configuration description can be found [here](https://github.com/tulihub/moonbot/wiki/application.properties).
 
