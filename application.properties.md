@@ -76,4 +76,5 @@ pt.feeder.show.pairs=true
     * crumbs.\<coin\> (optional)- set the minimum amount to track for specific coin, aka "dust".
     * moonbot.keys.max.length (optional)- set maximum number of buttons keys
     * moonbot.debug (optional)- set to true to log debug information
+    * moonbot.less.emojis - use less emojis when displaying data
 
