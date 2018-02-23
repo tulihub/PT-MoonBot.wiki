@@ -14,7 +14,6 @@
 Advanced configuration description can be found [here](https://github.com/tulihub/moonbot/wiki/application.properties).
 
 Join our community for more support: <br>
-Telegram: https://t.me/MoonBot_com <br>
-Discord: https://discord.gg/aJ3Ryu7 
+Discord: https://discord.gg/aJ3Ryu7 <br>
 
 **On Windows server its recommended to run the exe via command line. 
