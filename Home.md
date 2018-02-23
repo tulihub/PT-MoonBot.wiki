@@ -54,4 +54,5 @@ Val: Current value of your holdings.<br />
 <br />
 ### More info: <br />
 Installation: https://github.com/tulihub/moonbot/wiki/Quick-Installation<br />
+Telegram Assistant: https://t.me/AssistantMoonBot <br>
 Discord: https://discord.gg/aJ3Ryu7  <br />
