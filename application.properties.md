@@ -41,7 +41,7 @@ binance.api.secret=
 
 ### Profit Trailer integraion <br>
 Moonbot uses several methods to read, update and display Profit Trailer data.  <br>
-You can update those settings to enforce non-default values:<br>
+You can update those settings to enforce non-default values:<br><br>
 Profit Trailer host - to monitor PT is active (default to localhost)
 ``` markdown
 profit.trailer.host=
@@ -50,6 +50,10 @@ Profit Trailer port (default to 8081)
 ``` markdown
 profit.trailer.port=
 ```
+Profit Trailer ssl mode (default to false)
+``` markdown
+profit.trailer.use.ssl=
+```
 Profit Trailer directory - Profit Trailer **directory** path  (default to "../ProfitTrailer") 
 ``` markdown
 profit.trailer.directory=
@@ -57,6 +61,10 @@ profit.trailer.directory=
 Profit Trailer restart command - (BETA | Tested on linux & macos), set your PT restart command to enable the /restartpt command. 
 ``` markdown
 profit.trailer.restart.command=
+```
+Disable Profit Trailer health-check monitor (default false)
+``` markdown
+pt.monitor.disabled=
 ```
 
 ### PT Feeder properties:<br>
@@ -72,9 +80,10 @@ pt.feeder.show.pairs=true
 
 
 ### Others 
-    * monitor.btc.watch_rate (optional)- set the change in usd price you want to get notification for
-    * crumbs.\<coin\> (optional)- set the minimum amount to track for specific coin, aka "dust".
-    * moonbot.keys.max.length (optional)- set maximum number of buttons keys
-    * moonbot.debug (optional)- set to true to log debug information
+    * monitor.btc.watch_rate - set the change in usd price you want to get notification for
+    * crumbs.\<coin\> - set the minimum amount to track for specific coin, aka "dust".
+    * moonbot.keys.max.length - set maximum number of buttons keys
+    * moonbot.debug - set to true to log debug information
     * moonbot.less.emojis - use less emojis when displaying data
+    * moonbot.binance.throttle.min = set binance api throttling in minutes, default 0.5.
 
