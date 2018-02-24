@@ -4,7 +4,7 @@
 2. Move moonbot folder near your Profit Trailer folder<br> ![folder structure example](https://github.com/tulihub/moonbot/blob/master/folder%20structure%20example.png)
 3. Update following fields in application.properties file:
      * bot.user_id - your Telegram chat id. Can be found at [@MyTelegramID_bot](https://telegram.me/MyTelegramID_bot)
-     * bot.token - create your bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here     
+     * bot.token - create **new** telegram bot using [@BotFather](https://telegram.me/BotFather) and place your bot token here     
      * profit.trailer.directory.path - set your PT folder path, i.e "../ProfitTrailer"
 4. Enter your telegram bot, press "Start"
 5. Run: 
