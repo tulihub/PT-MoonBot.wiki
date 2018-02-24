@@ -42,7 +42,7 @@ binance.api.secret=
 ### Profit Trailer integraion <br>
 Moonbot uses several methods to read, update and display Profit Trailer data.  <br>
 You can update those settings to enforce non-default values:<br><br>
-Profit Trailer host - to monitor PT is active (default to localhost)
+Profit Trailer host - using PT api to retrieve PT data (default to localhost)
 ``` markdown
 profit.trailer.host=
 ```
