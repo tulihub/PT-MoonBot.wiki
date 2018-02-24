@@ -8,12 +8,10 @@
      * profit.trailer.directory.path - set your PT folder path, i.e "../ProfitTrailer"
 4. Enter your telegram bot, press "Start"
 5. Run: 
-    * Windows**: enter command line, run moonbot.exe and wait for > I'm UP! message
+    * Windows: double click run-moonbot.bat and wait for > I'm UP! message
     * MacOs\Linux: run ./moonbot from terminal and wait for > I'm UP! message
 
 Advanced configuration description can be found [here](https://github.com/tulihub/moonbot/wiki/application.properties).
 
 Join our community for more support: <br>
-Discord: https://discord.gg/aJ3Ryu7 <br>
-
-**On Windows server its recommended to run the exe via command line. 
+Discord: https://discord.gg/aJ3Ryu7 <br> 
