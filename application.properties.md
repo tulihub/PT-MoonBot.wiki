@@ -62,7 +62,7 @@ Profit Trailer restart command - (BETA | Tested on linux & macos), set your PT r
 ``` markdown
 profit.trailer.restart.command=
 ```
-Disable Profit Trailer buy\sold notifications (default false)
+Disable Profit Trailer bought\sold notifications (default false)
 ``` markdown
 profit.trailer.disable.notifications=
 ```
