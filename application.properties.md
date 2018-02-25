@@ -62,10 +62,19 @@ Profit Trailer restart command - (BETA | Tested on linux & macos), set your PT r
 ``` markdown
 profit.trailer.restart.command=
 ```
+Disable Profit Trailer buy\sold notifications (default false)
+``` markdown
+profit.trailer.disable.notifications=
+```
+Disable Profit Trailer log watcher (default false)
+``` markdown
+profit.trailer.disable.logwatcher=
+```
 Disable Profit Trailer health-check monitor (default false)
 ``` markdown
 pt.monitor.disabled=
 ```
+
 
 ### PT Feeder properties:<br>
 To enable feeder settings, set the following property with the path to your feeder folder.<br>
