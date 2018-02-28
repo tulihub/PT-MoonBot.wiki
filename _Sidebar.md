@@ -1,1 +1,4 @@
-# Installation
+### Menu 
+[Home](https://github.com/tulihub/PT-MoonBot/wiki) <br>
+[Quick Installation](https://github.com/tulihub/PT-MoonBot/wiki/Quick-Installation)<br>
+[Application Properties](https://github.com/tulihub/PT-MoonBot/wiki/application.properties)<br>
