@@ -95,4 +95,6 @@ pt.feeder.show.pairs=true
     * moonbot.debug - set to true to log debug information
     * moonbot.less.emojis - use less emojis when displaying data
     * moonbot.binance.throttle.min = set binance api throttling in minutes, default 0.5.
+    * moonbot.market - set Market (ETH\USDT\BTC). tether and ethereum are beta. 
+    * moonbot.timezone.offset - set timezone offset to display correct sold time (+1, -3, etc.)
 
