@@ -11,4 +11,6 @@ Invite your bot to groups! <br>
 `/allowgroup` : ⛔️ Allow all group members to control your bot.<br>
 `/bangroup` : Ban group members from controlling your bot.<br>
 <br>
+
+** `bot.user_id` should stay with your **user** telegram id, no need to change it. <br>
 ** Don't forget to mention your bot name ([@<your_bot>](@<your_bot>)) 
