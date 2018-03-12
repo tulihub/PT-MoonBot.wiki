@@ -41,6 +41,9 @@ binance.api.secret=
 
 ### Profit Trailer integraion <br>
 Moonbot uses several methods to read, update and display Profit Trailer data.  <br>
+In order to provide all available features, and retrieve your most up-to-date PT info, MoonBot uses PT's `server.password` property to allow access to its data.<br>
+Although its not a must - if you remove the password property, you will still be able to see the sales\dca\pairs and control PT, but PT summary view, as long as Monitor and other features will not be available.<br>
+
 You can update those settings to enforce non-default values:<br><br>
 Profit Trailer host - using PT api to retrieve PT data (default to localhost)
 ``` markdown
