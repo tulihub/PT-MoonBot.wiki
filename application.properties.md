@@ -77,6 +77,10 @@ Disable Profit Trailer health-check monitor (default false)
 ``` markdown
 pt.monitor.disabled=
 ```
+Set Market percent change you would like to be notified on, i.e when your MARKET coin changes in this rate, you will get alert on it.
+``` markdown
+monitor.percentage.change=
+```
 
 
 ### PT Feeder properties:<br>
