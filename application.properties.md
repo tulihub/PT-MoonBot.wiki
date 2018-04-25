@@ -52,6 +52,7 @@ profit.trailer.host=
 Profit Trailer port (default to 8081)
 ``` markdown
 profit.trailer.port=
+```
 Profit Trailer api token (use the same value as you have in PT's application.properties)
 ``` markdown
 pt.server.api_token=
