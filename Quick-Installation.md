@@ -1,4 +1,4 @@
-5 minutes setup:
+Setup:
 
 1. Download latest version from [here](https://github.com/tulihub/moonbot/releases) and unzip the files
 2. Move moonbot folder near your Profit Trailer folder<br> ![folder structure example](https://github.com/tulihub/moonbot/blob/master/dir/f_e.png )
